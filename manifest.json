@@ -1,0 +1,16 @@
+{
+  "name": "翠华楼经营模拟器",
+  "short_name": "青楼模拟",
+  "description": "一个关于经营青楼的角色扮演游戏。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4CAF50",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>青楼经营模拟器</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <div id="game-container">
+    <h1>翠华楼经营模拟器</h1>
+    <div id="story">
+      <p>欢迎来到翠华楼，今天将是一个充满挑战与机遇的日子。</p>
+    </div>
+    <div id="choices">
+      <button id="choice-1">选择1</button>
+      <button id="choice-2">选择2</button>
+      <button id="choice-3">选择3</button>
+    </div>
+    <div id="stats">
+      <p><strong>资金：</strong><span id="money">1000</span> 两</p>
+      <p><strong>声望：</strong><span id="reputation">5</span>/100</p>
+      <p><strong>情感值：</strong><span id="emotion">0</span>/100</p>
+    </div>
+    <button id="save-button">保存进度</button>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>

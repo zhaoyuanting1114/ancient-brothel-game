@@ -1,0 +1,35 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f3f0e7;
+  color: #3e3e3e;
+  text-align: center;
+  padding: 20px;
+}
+
+#game-container {
+  padding: 20px;
+  margin: auto;
+  max-width: 800px;
+  border: 2px solid #ccc;
+  background-color: #fff;
+  border-radius: 10px;
+}
+
+button {
+  padding: 10px;
+  background-color: #6e7c7e;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #4f5d5b;
+}
+
+#stats p {
+  font-size: 18px;
+  font-weight: bold;
+}
